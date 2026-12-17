@@ -2,14 +2,13 @@
 
 按地图整理任务物品、钥匙和进图目标，并提供任务悬浮窗与 BTR 路线预测的 Windows 桌面工具。
 
-[1.6.2 版本说明与玩家包](https://github.com/y1751487-ai/TarkovRaidPrep/releases/tag/v1.6.2) · [下载最新玩家版](https://github.com/y1751487-ai/TarkovRaidPrep/releases/latest)
+[1.6.3 版本说明与玩家包](https://github.com/y1751487-ai/TarkovRaidPrep/releases/tag/v1.6.3) · [下载最新玩家版](https://github.com/y1751487-ai/TarkovRaidPrep/releases/latest)
 
-## 1.6.2 更新内容
+## 1.6.3 更新内容
 
-- 地图准备清单新增任务经验汇总，统计当前列表中的全部任务完成后预计获得的基础奖励，按任务 ID 去重；未确认的奖励单独提示。
-- 汇总不含奖励加成和局内经验，跨地图任务仍需完成其他目标。
-- 留物清单新增物品与来源搜索，支持中文、英文和备选物品；按回车或点击搜索提交，输入时不实时查询。
-- 搜索可与收藏家／藏身处筛选叠加，仅匹配当前分类来源；清除后恢复本类列表，已有数量、草稿和双向同步保留，无需重置档案。
+修复 gh-proxy.com 跳转到 GitHub 附件下载地址时，旧版误报“发布信息或附件不符合更新要求”的问题。程序和独立任务资料均支持这种跳转，下载仍会验证发布签名和文件完整性。
+
+**旧版检查更新报错的玩家请手动升级一次。** 退出任务准备，下载并解压 [1.6.3 玩家包](https://github.com/y1751487-ai/TarkovRaidPrep/releases/download/v1.6.3/TarkovTaskPrep-1.6.3-Player-win-x64.zip)（[镜像下载](https://gh-proxy.com/https://github.com/y1751487-ai/TarkovRaidPrep/releases/download/v1.6.3/TarkovTaskPrep-1.6.3-Player-win-x64.zip)），用包内的 `TarkovRaidPrep.exe` 替换原程序后打开。已有任务记录和设置会自动沿用，后续可在“设置 → 程序更新”升级。
 
 ## 安装与更新
 
